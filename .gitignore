@@ -1,0 +1,13 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+slprj/
+
+# macOS system files
+.DS_Store
+
+# ThingSpeak API credentials
+config.m
+secrets.m
+.env
